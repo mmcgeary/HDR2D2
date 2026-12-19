@@ -37,7 +37,7 @@ Guide: [Drive Setup](DRIVE_SETUP.md)
 - [ ] Wheel direction set in VESC Tool: positive duty rolls each wheel forward
 - [ ] Current, voltage and PPM settings written on both halves; settings record filled in
 - [ ] Elevon mix on; PPM mapping done on both halves
-- [ ] Failsafe set: CH1, CH2, CH4 centred, CH5 (SwA) up
+- [ ] Failsafe set: CH1, CH2, CH4 centred, CH5 (SwC) up
 - [ ] Safety tests 1–7 passed, including centre-stick braking (test 2)
 - [ ] Floor test 8 passed
 
