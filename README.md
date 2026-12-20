@@ -83,8 +83,9 @@ flowchart LR
 
 | Path | Contents |
 | --- | --- |
-| [`AstroPixelsPlus/`](AstroPixelsPlus/) | Dome firmware: stock AstroPixelsPlus plus `R2Logic.h` and `R2Remote.h` |
-| [`tests/`](tests/) | PC tests for the firmware logic: `python3 -m unittest discover tests` |
+| [`AstroPixelsPlus/`](AstroPixelsPlus/) | Dome firmware: stock AstroPixelsPlus plus `R2*.h` |
+| [`tests/`](tests/) | PC tests for firmware logic, magnet template, site links and wiring reference: `python3 -m unittest discover tests` |
+| [`tools/magnet_template.py`](tools/magnet_template.py) | Generates the printable 13-magnet dome ring SVG template |
 | [`docs/astropixels/`](docs/astropixels/) | AstroPixels reference documentation |
 | [`docs/images/`](docs/images/) | Transmitter layout image and the Flipsky wiring sheet |
 | [`index.html`](index.html) | Home page of the [GitHub Pages site](https://mmcgeary.github.io/HDR2D2/): links to the tools and guides |

@@ -84,7 +84,7 @@ Full details: [Wiring](WIRING.md) §1–2 and [Power](POWER.md) §8.
 
 ## 3. Test
 
-1. Insert the SD card. Fit B-LOGIC (2A) and F5 (5A).
+1. Insert the SD card. Confirm B-LOGIC (2A) is fitted and fit F5 (5A).
 2. Turn the transmitter on. Set VrB (volume) to one-quarter.
 3. Power the droid on.
 

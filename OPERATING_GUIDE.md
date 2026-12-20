@@ -2,7 +2,7 @@
 
 How to drive R2 and use the dome, sounds and lights. One-time setup is in [Transmitter Setup](TRANSMITTER_SETUP.md).
 
-![FlySky FS-i6X layout](docs/images/flysky_fs_i6x_layout.png)
+![FlySky FS-i6X layout](docs/images/flysky_fs_i6x_layout.svg)
 
 ## Controls
 

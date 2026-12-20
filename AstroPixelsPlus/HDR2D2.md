@@ -18,7 +18,7 @@ Every change in a stock file is marked with a `HDR2D2` comment. `git diff a242c7
 
 | File | Change |
 | --- | --- |
-| `AstroPixelsPlus.ino` | Servo table: six holo servos on PCA9685 0x40 channels 0–5, 1000–2000 µs. Dome panel servos removed. |
+| `AstroPixelsPlus.ino` | Servo table: six holo servos on PCA9685 0x40 channels 0–5 (ReelTwo pins 1–6), 1000–2000 µs. Dome panel servos removed. |
 | `AstroPixelsPlus.ino` | Sound module fixed to DFPlayer, ignoring saved settings |
 | `AstroPixelsPlus.ino` | Marcduino serial input and pass-through off; Serial2 carries iBUS |
 | `AstroPixelsPlus.ino` | Holo servos not assigned to the holo lights; `R2Remote` moves them |
@@ -30,6 +30,7 @@ Every change in a stock file is marked with a `HDR2D2` comment. `git diff a242c7
 | `MarcduinoSound.h` | `isVocalizing()`: true for 2 seconds after a sound starts (the DFPlayer's BUSY pin isn't wired) |
 | `MarcduinoSound.h` | DFPlayer plays `/mp3/NNNN.mp3` by number (`playMp3Folder`), not by copy order |
 | `MarcduinoSound.h` | DFPlayer ACKs off after start-up: each command takes 10 ms and never waits for a reply |
+| `MarcduinoSound.h` | `stopRandom()` sets `fRandomEnabled = false` (stock set `true`, turning random chatter on after manual `$` commands) |
 | `platformio.ini` | Library versions pinned |
 
 ## Behaviour

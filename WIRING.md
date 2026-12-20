@@ -18,7 +18,7 @@ flowchart LR
     RX -->|"CH1"| VL["VESC half A → left wheel"]
     RX -->|"CH2"| VR["VESC half B → right wheel"]
     RX -->|"i-BUS SERVO, ring CH3"| SH["Level shifter (dome)"]
-    SH -->|"GPIO16"| ESP["AstroPixels ESP32 (dome)"]
+    SH -->|"GPIO16 (iBUS), GPIO5 (Hall)"| ESP["AstroPixels ESP32 (dome)"]
     HALL["Dome Hall sensor"] --> SH
     ESP -->|"GPIO4 → shifter → ring CH6"| DS["Dome servo (body)"]
     ESP -->|"GPIO19 → ring CH4 → 1k"| DF["DFPlayer (body)"]

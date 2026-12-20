@@ -64,7 +64,7 @@ Wi-Fi is off. The droid needs no Wi-Fi to run. To use the stock web page or Wi-F
 
 | Problem | Fix |
 | --- | --- |
-| A holo touches its stop | Narrow that servo's row in the servo table, for example `{2, 1100, 1900, HOLO_HSERVO}`, rebuild and reflash |
+| A holo touches its stop | Narrow that servo's row in the servo table (ReelTwo numbers PCA9685 pins 1–6 for channels 0–5), for example `{3, 1100, 1900, HOLO_HSERVO}` for channel 2, rebuild and reflash |
 | A holo looks the wrong way (left instead of right, or up when sad) | Set that eye's axis to `true` in `kEyeFlipH` / `kEyeFlipV` in `AstroPixelsPlus/R2Eyes.h` (order: front, rear, top), rebuild and reflash |
 
 ## 4. Radio link (iBUS)
@@ -83,6 +83,8 @@ If SwC does nothing:
 - Check the receiver's serial output is set to i-BUS.
 
 Never plug USB into the ESP32 while it sits in a powered AstroPixels board.
+
+**Following the [Bring-Up Checklist](BRING_UP.md)?** Stage 4 is complete. Do [Sound Setup](SOUND_SETUP.md) next (Stage 5) so sound works for the SwB test below, then return here for §5–7 (Stage 6).
 
 ## 5. Magnet ring and dome sensor
 
@@ -130,4 +132,4 @@ Before the receiver is heard, the firmware sends the dome servo no pulses, so th
 
 ## 8. Done
 
-The dome is ready. Continue with [Sound Setup](SOUND_SETUP.md).
+The dome is ready. Finish Stage 7 of the [Bring-Up Checklist](BRING_UP.md) (strain relief, labels, and the [Operating Guide](OPERATING_GUIDE.md)).

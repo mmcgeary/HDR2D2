@@ -45,7 +45,7 @@ Half B has unpopulated receiver pads in the same position as half A's soldered l
 3. Solder the servo lead's signal and ground wires to the matching pads. Leave the 5V pad empty.
 4. Glue the lead down next to the pads so a pull can't lift them.
 5. Refit the heat sink with its thermal pad. Tighten every screw.
-6. Repeat §1 on half B's USB port with receiver CH2.
+6. Unplug half A's receiver lead, reconnect the receiver to B-LOGIC (half B's soldered lead has no 5V wire), plug receiver CH2 into half B's lead, and repeat §1 steps 4–5 on half B's USB port (confirm 1.0–2.0 ms, 1.5 ms centred in **PPM → Mapping**).
 
 ## 3. Final lead wiring
 

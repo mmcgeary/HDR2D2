@@ -6,6 +6,8 @@ Menu names are from the stock FS-i6X firmware. Hold **OK** to open the menu, **C
 
 ## Channel map
 
+![FlySky FS-i6X layout](docs/images/flysky_fs_i6x_layout.svg)
+
 | Channel | Control | Used by | Function |
 | --- | --- | --- | --- |
 | CH1 | Right stick (mixed) | VESC half A | Left wheel |

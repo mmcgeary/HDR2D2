@@ -28,7 +28,7 @@ Guide: [Transmitter Setup](TRANSMITTER_SETUP.md)
 
 Guide: [Drive Setup](DRIVE_SETUP.md)
 
-- [ ] CAN switch OFF
+- [ ] F1 (15A) fitted; CAN switch OFF
 - [ ] Half A reads receiver CH1 in VESC Tool
 - [ ] Half B receiver lead soldered; continuity checks passed
 - [ ] Half B reads receiver CH2 in VESC Tool
@@ -43,7 +43,7 @@ Guide: [Drive Setup](DRIVE_SETUP.md)
 
 ## Stage 4: Dome electronics
 
-Guide: [Dome Setup](DOME_SETUP.md)
+Guide: [Dome Setup](DOME_SETUP.md) §1–4
 
 - [ ] Firmware flashed; `#APZERO` done
 - [ ] D-LOGIC (3A) fitted: logics, PSIs and holo LEDs work
@@ -54,7 +54,7 @@ Guide: [Dome Setup](DOME_SETUP.md)
 
 Guide: [Sound Setup](SOUND_SETUP.md)
 
-- [ ] SD card prepared: FAT32, `mp3` folder, numbered files
+- [ ] SD card prepared: FAT32, `mp3` folder, numbered film clips + phrase banks (or set `MOOD_SOUNDS_CLIPS_ONLY` and reflash)
 - [ ] DFPlayer serial through slip ring CH4/CH5
 - [ ] F5 (5A) fitted
 - [ ] Start-up sound plays
@@ -63,7 +63,7 @@ Guide: [Sound Setup](SOUND_SETUP.md)
 
 ## Stage 6: Dome rotation
 
-Guide: [Dome Setup](DOME_SETUP.md)
+Guide: [Dome Setup](DOME_SETUP.md) §5–7
 
 - [ ] Magnet ring glued from the printed template: 13 magnets, same face up
 - [ ] Dome sensor mounted: its LED blinks 13 times per turn, twice close together at front

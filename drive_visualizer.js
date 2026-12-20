@@ -4,7 +4,7 @@
 
 // Global state
 const state = {
-  currentDesign: "B", // "A" = Dual-Stage Belts, "B" = Worm Gearmotor Direct Drive
+  currentDesign: "C", // "A" = Dual-Stage Belts, "B" = Worm Gearmotor, "C" = Razor Hub Motor
   hoveredComponent: null,
   showDimensions: true,
   showClearances: true,
@@ -2159,6 +2159,5 @@ function drawAllViews() {
 // Entrypoint
 window.addEventListener("DOMContentLoaded", () => {
   initEvents();
-  drawAllViews();
-  updateCalculations();
+  selectDesign("C");
 });

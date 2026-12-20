@@ -1,0 +1,173 @@
+<svg viewBox="0 0 800 456" width="800" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <defs>
+    <marker id="arrow-gray" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#22c55e"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#a855f7"/>
+    </marker>
+    <marker id="arrow-pink" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#ec4899"/>
+    </marker>
+  </defs>
+
+  <!-- Card background (readable on both light and dark GitHub themes) -->
+  <rect x="1" y="1" width="798" height="454" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Title (centered on content x=400) -->
+  <text x="400" y="32" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">FlySky FS-i6X Controls — Simplified Droid</text>
+  <text x="400" y="48" font-size="10" fill="#64748b" text-anchor="middle">Mode 2 · Elevon mix on CH1/CH2 · Failsafe: CH1, CH2, CH4 centred, CH5 (SwC) up</text>
+
+  <!-- Layer 1: Transmitter body (x=258..542, y=148..430, center=400) -->
+  <rect x="258" y="148" width="284" height="282" rx="22" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="267" y="157" width="266" height="264" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Small top antenna nub centered at x=400 -->
+  <rect x="392" y="136" width="16" height="12" rx="3" fill="#475569"/>
+
+  <!-- Top controls silkscreen + hardware icons -->
+  <!-- SwA: outer-left 2-pos toggle (cx=282, cy=184, r=9) -->
+  <text x="282" y="169" font-size="9" font-weight="600" fill="#64748b" text-anchor="middle">SwA</text>
+  <circle cx="282" cy="184" r="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="282" cy="184" r="3.5" fill="#94a3b8"/>
+
+  <!-- SwB: inner-left 2-pos toggle (cx=320, cy=184, r=9) -->
+  <text x="320" y="169" font-size="9" font-weight="600" fill="#6b21a8" text-anchor="middle">SwB</text>
+  <circle cx="320" cy="184" r="9" fill="#f3e8ff" stroke="#a855f7" stroke-width="1.5"/>
+  <circle cx="320" cy="184" r="3.5" fill="#a855f7"/>
+
+  <!-- VrA: left rotary knob (cx=368, cy=182, r=13) -->
+  <circle cx="368" cy="182" r="13" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.8"/>
+  <line x1="368" y1="182" x2="361" y2="173" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+  <text x="368" y="207" font-size="9" font-weight="600" fill="#b45309" text-anchor="middle">VrA</text>
+
+  <!-- VrB: right rotary knob (cx=432, cy=182, r=13) -->
+  <circle cx="432" cy="182" r="13" fill="#d1fae5" stroke="#22c55e" stroke-width="1.8"/>
+  <line x1="432" y1="182" x2="439" y2="173" stroke="#166534" stroke-width="2" stroke-linecap="round"/>
+  <text x="432" y="207" font-size="9" font-weight="600" fill="#166534" text-anchor="middle">VrB</text>
+
+  <!-- SwC: inner-right 3-pos toggle (cx=480, cy=184, r=9) -->
+  <text x="480" y="169" font-size="9" font-weight="600" fill="#1e40af" text-anchor="middle">SwC</text>
+  <circle cx="480" cy="184" r="9" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <circle cx="480" cy="184" r="3.5" fill="#3b82f6"/>
+
+  <!-- SwD: outer-right 2-pos toggle (cx=518, cy=184, r=9) -->
+  <text x="518" y="169" font-size="9" font-weight="600" fill="#64748b" text-anchor="middle">SwD</text>
+  <circle cx="518" cy="184" r="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="518" cy="184" r="3.5" fill="#94a3b8"/>
+
+  <!-- Radio nameplate -->
+  <rect x="372" y="216" width="56" height="16" rx="4" fill="#1e293b"/>
+  <text x="400" y="227" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">FS-i6X</text>
+
+  <!-- Left Gimbal (Dome Rotation: cx=326, cy=312, r=36, bounds x=290..362, y=276..348) -->
+  <circle cx="326" cy="312" r="36" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+  <circle cx="326" cy="312" r="24" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <!-- Horizontal active axis indicator -->
+  <line x1="305" y1="312" x2="347" y2="312" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="326" y1="296" x2="326" y2="328" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="326" cy="312" r="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8"/>
+  <circle cx="326" cy="312" r="2.5" fill="#1e40af"/>
+
+  <!-- Right Gimbal (Foot Drive: cx=474, cy=312, r=36, bounds x=438..510, y=276..348) -->
+  <circle cx="474" cy="312" r="36" fill="#fdf2f8" stroke="#ec4899" stroke-width="1.8"/>
+  <circle cx="474" cy="312" r="24" fill="#ffffff" stroke="#f9a8d4" stroke-width="1"/>
+  <!-- 4-way active axes indicator -->
+  <line x1="453" y1="312" x2="495" y2="312" stroke="#ec4899" stroke-width="2" stroke-linecap="round"/>
+  <line x1="474" y1="291" x2="474" y2="333" stroke="#ec4899" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="474" cy="312" r="8" fill="#fce7f3" stroke="#9d174d" stroke-width="1.8"/>
+  <circle cx="474" cy="312" r="2.5" fill="#9d174d"/>
+
+  <!-- Center trim / lanyard detail -->
+  <rect x="394" y="294" width="12" height="36" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- LCD Screen (x=344..456, y=362..410) -->
+  <rect x="344" y="362" width="112" height="48" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="400" y="382" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">Model: R2</text>
+  <text x="400" y="397" font-size="9" fill="#475569" text-anchor="middle">PWM + i-BUS</text>
+
+  <!-- Menu buttons & power switch flanking LCD -->
+  <rect x="292" y="370" width="22" height="8" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="292" y="384" width="22" height="8" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <circle cx="303" cy="404" r="6" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="486" y="370" width="22" height="8" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="486" y="384" width="22" height="8" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="492" y="398" width="10" height="14" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+
+  <!-- Layer 2: Connectors (5px start clearance, 11px end clearance before target edge) -->
+  <!-- VrA box bottom (y=114) -> VrA knob top (y=169) -->
+  <path d="M368,119 L368,158" fill="none" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrow-orange)"/>
+  <!-- VrB box bottom (y=114) -> VrB knob top (y=169) -->
+  <path d="M432,119 L432,158" fill="none" stroke="#22c55e" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+
+  <!-- SwA box right (x=220) -> SwA toggle left (x=273) -->
+  <path d="M225,184 L262,184" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow-gray)"/>
+  <!-- SwD box left (x=580) -> SwD toggle right (x=527) -->
+  <path d="M575,184 L538,184" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow-gray)"/>
+
+  <!-- SwB box right (x=220, y=252) -> curves below SwA, points straight UP into SwB bottom (y=193) -->
+  <path d="M225,252 C275,252 320,236 320,204" fill="none" stroke="#a855f7" stroke-width="1.5" marker-end="url(#arrow-purple)"/>
+  <!-- SwC box left (x=580, y=252) -> curves below SwD, points straight UP into SwC bottom (y=193) -->
+  <path d="M575,252 C525,252 480,236 480,204" fill="none" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+
+  <!-- Left Stick box right (x=220, y=354) -> Left Gimbal left edge (x=290, y=312) -->
+  <path d="M225,354 C252,354 256,312 279,312" fill="none" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+  <!-- Right Stick box left (x=580, y=354) -> Right Gimbal right edge (x=510, y=312) -->
+  <path d="M575,354 C548,354 544,312 521,312" fill="none" stroke="#ec4899" stroke-width="1.5" marker-end="url(#arrow-pink)"/>
+
+  <!-- Layer 3: Callout Boxes -->
+  <!-- Top-left: VrA (x=135..385, y=62..114, width=250, height=52) -->
+  <rect x="135" y="62" width="250" height="52" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="260" y="82" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">VrA (CH7) — Mood</text>
+  <text x="260" y="100" font-size="10" fill="#64748b" text-anchor="middle">Mixed · Gen · Chat · Happy · Sad · Whistle</text>
+
+  <!-- Top-right: VrB (x=415..665, y=62..114, width=250, height=52) -->
+  <rect x="415" y="62" width="250" height="52" rx="8" fill="#d1fae5" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="540" y="82" font-size="12" font-weight="700" fill="#166534" text-anchor="middle">VrB (CH8) — Volume</text>
+  <text x="540" y="100" font-size="10" fill="#64748b" text-anchor="middle">CCW: silent · CW: loudest (0–30)</text>
+
+  <!-- Left 1: SwA (x=20..220, y=158..210, width=200, height=52) -->
+  <rect x="20" y="158" width="200" height="52" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="120" y="178" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">SwA (CH9) — Unused</text>
+  <text x="120" y="196" font-size="10" fill="#64748b" text-anchor="middle">2-position switch (spare)</text>
+
+  <!-- Left 2: SwB (x=20..220, y=236..302, width=200, height=66) -->
+  <rect x="20" y="236" width="200" height="66" rx="8" fill="#f3e8ff" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="120" y="256" font-size="12" font-weight="700" fill="#6b21a8" text-anchor="middle">SwB (CH6) — Play Sound</text>
+  <text x="120" y="274" font-size="10" fill="#475569" text-anchor="middle">Flip down: play mood sound</text>
+  <text x="120" y="290" font-size="10" fill="#64748b" text-anchor="middle">+ holo flick (Aware) / gesture (Alive)</text>
+
+  <!-- Left 3: Left Stick (x=20..220, y=328..394, width=200, height=66) -->
+  <rect x="20" y="328" width="200" height="66" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="120" y="348" font-size="12" font-weight="700" fill="#1e40af" text-anchor="middle">Left Stick — Dome</text>
+  <text x="120" y="366" font-size="10" fill="#475569" text-anchor="middle">CH4 L/R: CCW / CW (always wins)</text>
+  <text x="120" y="382" font-size="10" fill="#64748b" text-anchor="middle">CH3 up/down: unused</text>
+
+  <!-- Right 1: SwD (x=580..780, y=158..210, width=200, height=52) -->
+  <rect x="580" y="158" width="200" height="52" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="680" y="178" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">SwD (CH10) — Unused</text>
+  <text x="680" y="196" font-size="10" fill="#64748b" text-anchor="middle">2-position switch (spare)</text>
+
+  <!-- Right 2: SwC (x=580..780, y=236..302, width=200, height=66) -->
+  <rect x="580" y="236" width="200" height="66" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="680" y="256" font-size="12" font-weight="700" fill="#1e40af" text-anchor="middle">SwC (CH5) — Behaviour</text>
+  <text x="680" y="274" font-size="10" fill="#475569" text-anchor="middle">Up: Still · Mid: Aware · Down: Alive</text>
+  <text x="680" y="290" font-size="10" fill="#64748b" text-anchor="middle">3-position switch · Failsafe: Up</text>
+
+  <!-- Right 3: Right Stick (x=580..780, y=328..394, width=200, height=66) -->
+  <rect x="580" y="328" width="200" height="66" rx="8" fill="#fce7f3" stroke="#ec4899" stroke-width="1.5"/>
+  <text x="680" y="348" font-size="12" font-weight="700" fill="#9d174d" text-anchor="middle">Right Stick — Foot Drive</text>
+  <text x="680" y="366" font-size="10" fill="#475569" text-anchor="middle">CH1/CH2 Elevon: drive &amp; turn</text>
+  <text x="680" y="382" font-size="10" fill="#9d174d" text-anchor="middle">No arming switch · Failsafe: centre</text>
+</svg>
