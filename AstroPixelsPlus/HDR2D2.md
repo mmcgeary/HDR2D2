@@ -31,6 +31,7 @@ Every change in a stock file is marked with a `HDR2D2` comment. `git diff a242c7
 | `MarcduinoSound.h` | DFPlayer plays `/mp3/NNNN.mp3` by number (`playMp3Folder`), not by copy order |
 | `MarcduinoSound.h` | DFPlayer ACKs off after start-up: each command takes 10 ms and never waits for a reply |
 | `MarcduinoSound.h` | `stopRandom()` sets `fRandomEnabled = false` (stock set `true`, turning random chatter on after manual `$` commands) |
+| `MarcduinoSound.h` | `setVolume()` rounds to nearest DFPlayer step (0–30) instead of `ceil()`, which skipped level 1 on VrB |
 | `platformio.ini` | Library versions pinned |
 
 ## Behaviour

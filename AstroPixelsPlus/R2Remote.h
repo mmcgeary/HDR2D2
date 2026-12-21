@@ -87,7 +87,13 @@ public:
             fTracker.markSaved();
         }
         for (uint8_t i = 0; i < 6; i++)
+        {
             servoDispatch.setServoEasingMethod(i, Easing::SineEaseInOut);
+            // Centre each holo without passing through startPulse (1000 us):
+            // ServoDispatchPCA9685 initializes posNow to startPulse, so the
+            // 2-arg moveTo() would snap to 1000 us on the first move.
+            servoDispatch.moveTo(i, 0, 0, 0.5f, 0.5f);
+        }
     }
 
     void loop()

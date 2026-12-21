@@ -439,8 +439,15 @@ public:
             case kDisabled:
                 break;
             case kDFMini:
-                fDFMini.volume(ceil(volume * DF_VOLUME_MAX));
+            {
+                // HDR2D2: nearest-integer rounding so float(level)/30*30 doesn't
+                // overshoot by +1 under ceil(); keep 1 for small non-zero volumes ($p).
+                uint8_t level = uint8_t(volume * DF_VOLUME_MAX + 0.5f);
+                if (volume > 0.0f && level == 0)
+                    level = 1;
+                fDFMini.volume(level);
                 break;
+            }
             case kMP3Trigger:
                 sendMP3(MP3_VOLUME_CMD);
                 sendMP3(MP3_VOLUME_MIN - volume * MP3_VOLUME_MIN);
